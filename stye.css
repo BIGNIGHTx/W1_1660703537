@@ -1,0 +1,431 @@
+/* ===============================
+   Resume CSS Styling
+   Modern & Professional Design
+   =============================== */
+
+/* Reset และ Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+/* Container Styles */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.align-items-center {
+    align-items: stretch;
+}
+
+.col-md-9 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 15px;
+}
+
+.col-lg-5 {
+    flex: 0 0 40%;
+    max-width: 40%;
+    padding: 0 15px;
+}
+
+.col-lg-7 {
+    flex: 0 0 60%;
+    max-width: 60%;
+    padding: 0 15px;
+}
+
+/* Left Panel Styles */
+.resume-base {
+    background: linear-gradient(145deg, #2c3e50, #34495e) !important;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    padding: 30px !important;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.resume-base::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+}
+
+/* Profile Section */
+.profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-avatar {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.profile-avatar img {
+    width: 218px;
+    height: 220px;
+    border-radius: 30%;
+    border: 4px solid #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.profile-avatar img:hover {
+    transform: scale(1.05);
+}
+
+.profile-avatar-info h5 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0;
+    color: #fff !important;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    letter-spacing: 1px;
+}
+
+/* About Section */
+.about-candidate {
+    border-top: 2px solid rgba(255, 255, 255, 0.2) !important;
+    padding-top: 25px;
+    margin-bottom: 30px;
+}
+
+.candidate-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.candidate-info:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(5px);
+}
+
+.candidate-info h6 {
+    color: #fff !important;
+    font-weight: 600;
+    margin: 0;
+    font-size: 14px;
+    min-width: 80px;
+}
+
+.candidate-info h6 i {
+    margin-right: 8px;
+    width: 16px;
+    text-align: center;
+    color: #667eea;
+}
+
+.candidate-info p {
+    color: #ecf0f1 !important;
+    margin: 0;
+    font-size: 14px;
+    text-align: right;
+    flex: 1;
+}
+
+/* Skills Section */
+.mt-0 h5 {
+    color: #fff !important;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.progress {
+    height: 25px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.3) !important;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #667eea, #764ba2) !important;
+    border-radius: 12px;
+    position: relative;
+    transition: width 0.6s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.progress-bar-title {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.progress-bar-number {
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+/* Right Panel Styles */
+.resume-experience {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.timeline-box {
+    margin-bottom: 40px;
+}
+
+.resume-experience-title {
+    color: #2c3e50;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.resume-experience-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    border-radius: 2px;
+}
+
+/* Timeline Styles */
+.jobster-candidate-timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.jobster-candidate-timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, #667eea, #764ba2);
+}
+
+.jobster-timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.jobster-timeline-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.jobster-timeline-cricle {
+    position: absolute;
+    left: -25px;
+    top: 25px;
+    width: 20px;
+    height: 20px;
+    background: #fff;
+    border: 3px solid #667eea;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.jobster-timeline-cricle i {
+    color: #667eea;
+    font-size: 8px;
+}
+
+.jobster-timeline-time {
+    background: linear-gradient(90deg, #667eea, #764ba2) !important;
+    color: white !important;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border: none;
+    text-decoration: none;
+}
+
+/* เพิ่ม specificity สำหรับ timeline time */
+.dashboard-timeline-info .jobster-timeline-time {
+    color: #ffffff !important;
+    background: linear-gradient(90deg, #667eea, #764ba2) !important;
+}
+
+span.jobster-timeline-time {
+    color: #ffffff !important;
+    background: linear-gradient(90deg, #667eea, #764ba2) !important;
+}
+
+.dashboard-timeline-info h6 {
+    color: #2c3e50;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.dashboard-timeline-info span {
+    color: #667eea;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.dashboard-timeline-info p {
+    color: #6c757d;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .col-lg-5, .col-lg-7 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .resume-base {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+    }
+    
+    .resume-base,
+    .resume-experience {
+        padding: 20px;
+    }
+    
+    .profile-avatar img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .candidate-info {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .candidate-info p {
+        text-align: left;
+    }
+    
+    .jobster-candidate-timeline {
+        padding-left: 20px;
+    }
+}
+
+/* Animation Effects */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.resume-base,
+.resume-experience {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Custom Utilities */
+.text-white {
+    color: #fff !important;
+}
+
+.bg-primary {
+    background-color: #667eea !important;
+}
+
+.bg-dark {
+    background-color: #343a40 !important;
+}
+
+.bg-white {
+    background-color: #fff !important;
+}
+
+.p-4 {
+    padding: 1.5rem !important;
+}
+
+.mt-3 {
+    margin-top: 1rem !important;
+}
+
+.mt-2 {
+    margin-top: 0.5rem !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem !important;
+}
+
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
